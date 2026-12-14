@@ -1,0 +1,21 @@
+{
+  "name": "ai-assisted-testing-copilot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Thyagof/ai-assisted-testing-copilot.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Thyagof/ai-assisted-testing-copilot/issues"
+  },
+  "homepage": "https://github.com/Thyagof/ai-assisted-testing-copilot#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
